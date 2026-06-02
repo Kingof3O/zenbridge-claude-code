@@ -1,0 +1,28 @@
+# Secrets
+secrets/opencode-zen-api-key.txt
+.env
+*.env
+
+# Local user config
+config/project-path.txt
+config/proxy-dir.txt
+config/permission-mode.txt
+config/models-source-url.txt
+
+# Logs and temp
+*.log
+logs/
+tmp/
+temp/
+
+# Dependencies
+node_modules/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archives
+*.zip

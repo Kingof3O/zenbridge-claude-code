@@ -1,0 +1,1 @@
+%USERPROFILE%\opencode-cowork-proxy

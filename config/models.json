@@ -1,0 +1,32 @@
+[
+  {
+    "id": "big-pickle",
+    "name": "Big Pickle",
+    "free": true,
+    "enabled": true
+  },
+  {
+    "id": "deepseek-v4-flash-free",
+    "name": "DeepSeek V4 Flash Free",
+    "free": true,
+    "enabled": true
+  },
+  {
+    "id": "mimo-v2.5-free",
+    "name": "MiMo V2.5 Free",
+    "free": true,
+    "enabled": true
+  },
+  {
+    "id": "minimax-m3-free",
+    "name": "MiniMax M3 Free",
+    "free": true,
+    "enabled": true
+  },
+  {
+    "id": "nemotron-3-super-free",
+    "name": "Nemotron 3 Super Free",
+    "free": true,
+    "enabled": true
+  }
+]

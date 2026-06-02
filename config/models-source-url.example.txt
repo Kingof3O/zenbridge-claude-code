@@ -1,0 +1,1 @@
+https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME/main/config/models.json
